@@ -23,57 +23,121 @@
 <section class="section" id="categorias"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">Explora la tienda</div><h2>Compra por categorías</h2><div class="sub">Encuentra rápidamente lo que necesitas.</div></div></div><div class="categories">
 <a class="cat" href="#catalogo" data-jump="Abarrotes"><div class="caticon">🛒</div><strong>Abarrotes</strong><small>Productos para tu despensa</small></a><a class="cat" href="#catalogo" data-jump="Bebidas"><div class="caticon">🥤</div><strong>Bebidas</strong><small>Agua, gaseosas y más</small></a><a class="cat" href="#catalogo" data-jump="Limpieza"><div class="caticon">🧼</div><strong>Limpieza</strong><small>Para mantener cada espacio</small></a><a class="cat" href="#catalogo" data-jump="Cuidado personal"><div class="caticon">🧴</div><strong>Cuidado personal</strong><small>Higiene y bienestar diario</small></a>
 </div></div></section>
-<section class="section soft" id="catalogo"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">Nuestro catálogo</div><h2>Productos de distintas marcas</h2><div class="sub">Agrega productos al carrito y prepara tu pedido.</div></div></div><div class="filters" id="filters"><button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Abarrotes">Abarrotes</button><button class="filter" data-filter="Bebidas">Bebidas</button><button class="filter" data-filter="Limpieza">Limpieza</button><button class="filter" data-filter="Cuidado personal">Cuidado personal</button></div><div class="products" id="products"></div><div class="notice"><b>Catálogo de demostración:</b> los productos y precios mostrados son referenciales para probar el carrito. Antes de recibir compras reales, reemplazaremos esta lista por productos, marcas, presentaciones, precios y stock confirmados.</div></div></section>
+<section class="section soft" id="catalogo"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">Nuestro catálogo</div><h2>Productos de distintas marcas</h2><div class="sub">Agrega productos al carrito y prepara tu pedido.</div></div></div><div class="filters" id="filters"><button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Abarrotes">Abarrotes</button><button class="filter" data-filter="Bebidas">Bebidas</button><button class="filter" data-filter="Limpieza">Limpieza</button><button class="filter" data-filter="Cuidado personal">Cuidado personal</button></div><div class="products" id="products"></div><div class="notice" id="catalogNotice"><b>Catálogo conectado:</b> los productos, marcas, presentaciones y precios se consultan desde CASERITO STORE. Los pedidos aún no se registran ni se envían; estamos habilitando esa función de forma segura.</div></div></section>
 <section class="section" id="empresas"><div class="wrap"><div class="business"><div><div class="eyebrow">Atención corporativa</div><h2>¿Compras para tu negocio o empresa?</h2><p>Preparamos pedidos por volumen y coordinamos entregas. En una siguiente etapa incorporaremos precios especiales por caja y volumen.</p></div><a class="btn" href="#contacto">Solicitar información</a></div></div></section>
 <section class="section soft"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">Compra con confianza</div><h2>Entregas coordinadas</h2></div></div><div class="features"><div class="feature"><div class="caticon">📦</div><b>Preparación cuidadosa</b><p>Verificamos los productos y cantidades antes del despacho.</p></div><div class="feature"><div class="caticon">🚚</div><b>Delivery en Lima</b><p>Coordinamos la entrega en la dirección indicada por el cliente.</p></div><div class="feature"><div class="caticon">🚌</div><b>Envíos a provincias</b><p>Despachamos a la agencia de transporte elegida. El flete de la agencia se coordinará por separado.</p></div></div></div></section>
 <section class="section" id="contacto"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">Estamos para ayudarte</div><h2>Contacto</h2><div class="sub">Los datos de atención y las cuentas bancarias se configurarán antes del lanzamiento comercial.</div></div></div><div class="features"><div class="feature"><div class="caticon">💳</div><b>Medio de pago</b><p>Transferencia bancaria. El pedido quedará pendiente de validación del pago.</p></div><div class="feature"><div class="caticon">📍</div><b>Cobertura</b><p>Delivery en Lima Metropolitana y envío a provincias por agencias.</p></div><div class="feature"><div class="caticon">🏢</div><b>Empresas</b><p>Atención para compras por volumen y cotizaciones.</p></div></div></div></section>
 </main>
 <footer class="footer"><div class="wrap"><div class="footergrid"><div><div class="brandname" style="color:white">CASERITO<span>STORE</span></div><p>Todo lo que buscas, en un solo lugar.<br>Una tienda peruana, cercana y confiable.</p></div><div><h3>La tienda</h3><p><a href="#categorias">Categorías</a><br><a href="#catalogo">Catálogo</a><br><a href="#empresas">Ventas empresariales</a></p></div><div><h3>Atención</h3><p><a href="#contacto">Contacto</a><br>Lima y provincias<br>Perú</p></div></div><div class="copyright">© <span id="year"></span> CASERITO STORE. Todos los derechos reservados. Versión de demostración del proceso de compra.</div></div></footer>
 
-<div class="overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal"><div class="modalhead"><h2 id="cartTitle">Tu carrito</h2><button class="close" data-close="cartOverlay" aria-label="Cerrar">×</button></div><div class="modalbody"><div id="cartItems"></div><div class="totals"><span>Total referencial</span><span id="cartTotal">S/ 0.00</span></div><p class="sub">El costo de delivery en Lima o el flete de la agencia para provincias se confirmará antes de validar el pedido.</p><button class="primary" id="goCheckout" style="width:100%">Continuar con mis datos</button></div></div></div>
+<div class="overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal"><div class="modalhead"><h2 id="cartTitle">Tu carrito</h2><button class="close" data-close="cartOverlay" aria-label="Cerrar">×</button></div><div class="modalbody"><div id="cartItems"></div><div class="totals"><span>Total de productos</span><span id="cartTotal">S/ 0.00</span></div><p class="sub">El costo de delivery en Lima o el flete de la agencia para provincias se confirmará antes de validar el pedido.</p><button class="primary" id="goCheckout" style="width:100%">Continuar con mis datos</button></div></div></div>
 
 <div class="overlay" id="checkoutOverlay" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle"><div class="modal"><div class="modalhead"><h2 id="checkoutTitle">Finalizar pedido</h2><button class="close" data-close="checkoutOverlay" aria-label="Cerrar">×</button></div><div class="modalbody">
 <form id="checkoutForm"><div class="step">1 · Datos del comprador</div><div class="formgrid">
 <div class="field"><label for="name">Nombres y apellidos *</label><input id="name" name="name" required autocomplete="name"></div><div class="field"><label for="doc">DNI / RUC *</label><input id="doc" name="doc" required></div><div class="field"><label for="email">Correo electrónico *</label><input id="email" name="email" type="email" required autocomplete="email"></div><div class="field"><label for="phone">Celular *</label><input id="phone" name="phone" type="tel" required autocomplete="tel"></div>
 </div><div class="step" style="margin-top:23px">2 · Tipo de entrega</div><div class="formgrid"><div class="field"><label for="delivery">¿Dónde recibirás tu pedido? *</label><select id="delivery" name="delivery" required><option value="lima">Delivery en Lima</option><option value="province">Envío a provincia por agencia</option></select></div><div class="field" id="districtField"><label for="district">Distrito de entrega *</label><input id="district" name="district" placeholder="Ej. Surquillo"></div><div class="field full" id="addressField"><label for="address">Dirección completa *</label><input id="address" name="address" placeholder="Avenida, calle, número, referencia"></div><div class="field hidden" id="regionField"><label for="region">Departamento / provincia / ciudad *</label><input id="region" name="region" placeholder="Ej. Piura, Sullana"></div><div class="field hidden" id="agencyField"><label for="agency">Agencia de transporte *</label><input id="agency" name="agency" placeholder="Nombre de la agencia"></div><div class="field hidden full" id="consigneeField"><label for="consignee">Nombre y documento de quien recoge (opcional)</label><input id="consignee" name="consignee" placeholder="Nombre completo y DNI"></div><div class="field full"><label for="notes">Indicaciones adicionales (opcional)</label><textarea id="notes" name="notes" placeholder="Referencia, horario preferido u otra indicación"></textarea></div></div>
-<div class="step" style="margin-top:23px">3 · Medio de pago</div><div class="paybox"><b>Transferencia bancaria</b><br>Al confirmar, tu pedido quedará registrado en esta demostración como <b>pendiente de pago y validación</b>. Los datos bancarios oficiales y el mecanismo para adjuntar la constancia se habilitarán antes de abrir las ventas reales. No transfieras dinero usando esta versión de prueba.</div>
-<div class="summarybox"><b style="color:var(--navy)">Resumen del pedido</b><div id="checkoutSummary"></div><div class="summaryline" style="border-top:1px solid var(--line);margin-top:8px;padding-top:10px;font-weight:850"><span>Total referencial de productos</span><span id="checkoutTotal">S/ 0.00</span></div></div>
+<div class="step" style="margin-top:23px">3 · Medio de pago</div><div class="paybox"><b>Transferencia bancaria</b><br>Esta versión consulta el catálogo real de Supabase, pero todavía no registra ni envía pedidos. No realices transferencias. El registro seguro de pedidos y la validación de pagos se habilitarán en una siguiente etapa.</div>
+<div class="summarybox"><b style="color:var(--navy)">Resumen del pedido</b><div id="checkoutSummary"></div><div class="summaryline" style="border-top:1px solid var(--line);margin-top:8px;padding-top:10px;font-weight:850"><span>Total de productos de productos</span><span id="checkoutTotal">S/ 0.00</span></div></div>
 <label style="display:flex;gap:9px;align-items:flex-start;font-size:12px;color:#566273;line-height:1.5;margin:14px 0"><input type="checkbox" id="terms" required style="margin-top:3px"> Confirmo que mis datos son correctos y entiendo que el precio, stock, costo de entrega y pago deberán ser validados por CASERITO STORE.</label>
-<button class="primary" type="submit" style="width:100%">Confirmar pedido de demostración</button></form>
+<button class="primary" type="submit" style="width:100%">Preparar resumen de pedido</button></form>
 <div id="orderResult" class="hidden"></div>
 </div></div></div>
 <div class="toast" id="toast" role="status"></div>
 <script>
-const productsData=[
-{id:1,name:'Arroz extra',cat:'Abarrotes',detail:'Bolsa referencial de 5 kg',emoji:'🍚',price:22.90},
-{id:2,name:'Azúcar rubia',cat:'Abarrotes',detail:'Bolsa referencial de 5 kg',emoji:'🧂',price:19.50},
-{id:3,name:'Aceite vegetal',cat:'Abarrotes',detail:'Botella referencial de 1 L',emoji:'🫗',price:8.90},
-{id:4,name:'Fideos',cat:'Abarrotes',detail:'Paquete referencial de 500 g',emoji:'🍝',price:4.20},
-{id:5,name:'Leche evaporada',cat:'Abarrotes',detail:'Lata referencial',emoji:'🥫',price:4.80},
-{id:6,name:'Café',cat:'Abarrotes',detail:'Presentación referencial',emoji:'☕',price:12.50},
-{id:7,name:'Agua de mesa',cat:'Bebidas',detail:'Botella referencial de 2.5 L',emoji:'💧',price:3.50},
-{id:8,name:'Gaseosa familiar',cat:'Bebidas',detail:'Botella referencial de 3 L',emoji:'🥤',price:10.90},
-{id:9,name:'Jugo / néctar',cat:'Bebidas',detail:'Envase referencial de 1 L',emoji:'🧃',price:5.90},
-{id:10,name:'Detergente',cat:'Limpieza',detail:'Bolsa referencial de 2 kg',emoji:'🫧',price:15.90},
-{id:11,name:'Lavavajillas',cat:'Limpieza',detail:'Envase referencial',emoji:'🧽',price:6.50},
-{id:12,name:'Lejía',cat:'Limpieza',detail:'Botella referencial',emoji:'🧴',price:4.90},
-{id:13,name:'Shampoo',cat:'Cuidado personal',detail:'Envase referencial',emoji:'🧴',price:13.90},
-{id:14,name:'Jabón de tocador',cat:'Cuidado personal',detail:'Unidad referencial',emoji:'🧼',price:3.20},
-{id:15,name:'Pasta dental',cat:'Cuidado personal',detail:'Presentación referencial',emoji:'🪥',price:7.50},
-{id:16,name:'Papel higiénico',cat:'Cuidado personal',detail:'Paquete referencial',emoji:'🧻',price:14.90}
-];
-let active='Todos',cart={};const $=id=>document.getElementById(id);const money=n=>'S/ '+n.toFixed(2);
+const SUPABASE_URL='https://xwnmgmigmlpzksnvrsdi.supabase.co';
+const SUPABASE_ANON_KEY='sb_publishable_Aq70Utk26VsSMwrDfPmeNA_bHaNjB_p';
+let categories=[],productsData=[],active='Todos',cart={};
+const $=id=>document.getElementById(id);
+const money=n=>'S/ '+Number(n||0).toFixed(2);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const headers={'apikey':SUPABASE_ANON_KEY,'Authorization':'Bearer '+SUPABASE_ANON_KEY};
+async function apiGet(table,query){
+  const response=await fetch(`${SUPABASE_URL}/rest/v1/${table}?${query}`,{headers});
+  if(!response.ok){const detail=await response.text();throw new Error(`${table}: ${response.status} ${detail}`)}
+  return response.json();
+}
 function toast(t){$('toast').textContent=t;$('toast').style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>$('toast').style.display='none',2600)}
-function cartCount(){return Object.values(cart).reduce((a,b)=>a+b,0)}function cartTotal(){return productsData.reduce((s,p)=>s+p.price*(cart[p.id]||0),0)}
-function renderProducts(){const q=($('search').value||'').toLowerCase();const arr=productsData.filter(p=>(active==='Todos'||p.cat===active)&&(p.name+' '+p.cat+' '+p.detail).toLowerCase().includes(q));$('products').innerHTML=arr.map(p=>`<article class="product"><div class="productvisual">${p.emoji}</div><div class="productbody"><div class="tag">${p.cat}</div><h3>${p.name}</h3><p>${p.detail}</p><div class="productfoot"><span class="price">${money(p.price)}</span><button class="add" data-add="${p.id}">Agregar al carrito</button></div></div></article>`).join('')||'<div style="grid-column:1/-1;padding:30px;text-align:center;color:#6c7785">No encontramos productos con esa búsqueda.</div>';document.querySelectorAll('[data-add]').forEach(b=>b.addEventListener('click',()=>{const id=Number(b.dataset.add);cart[id]=(cart[id]||0)+1;updateCart();toast('Producto agregado al carrito');}));}
-function updateCart(){$('count').textContent=cartCount();}
-function open(id){$(id).classList.add('show');document.body.style.overflow='hidden'}function close(id){$(id).classList.remove('show');if(!document.querySelector('.overlay.show'))document.body.style.overflow=''}
-function renderCart(){const entries=productsData.filter(p=>cart[p.id]);$('cartItems').innerHTML=entries.length?entries.map(p=>`<div class="cartrow"><div><strong>${p.name}</strong><small>${money(p.price)} por unidad · ${p.cat}</small></div><div class="qty"><button data-minus="${p.id}" aria-label="Restar">−</button><b>${cart[p.id]}</b><button data-plus="${p.id}" aria-label="Sumar">+</button></div><button class="remove" data-remove="${p.id}">Quitar</button></div>`).join(''):'<p class="sub">Tu carrito está vacío. Explora el catálogo y agrega productos.</p>';$('cartTotal').textContent=money(cartTotal());$('goCheckout').disabled=!entries.length;document.querySelectorAll('[data-minus]').forEach(b=>b.onclick=()=>{let id=+b.dataset.minus;cart[id]--;if(cart[id]<=0)delete cart[id];updateCart();renderCart()});document.querySelectorAll('[data-plus]').forEach(b=>b.onclick=()=>{let id=+b.dataset.plus;cart[id]++;updateCart();renderCart()});document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{delete cart[+b.dataset.remove];updateCart();renderCart()});}
-function renderSummary(){const entries=productsData.filter(p=>cart[p.id]);$('checkoutSummary').innerHTML=entries.map(p=>`<div class="summaryline"><span>${p.name} × ${cart[p.id]}</span><span>${money(p.price*cart[p.id])}</span></div>`).join('');$('checkoutTotal').textContent=money(cartTotal());}
+function allPresentations(){return productsData.flatMap(p=>p.presentations.map(x=>({...x,product:p})));}
+function presentationById(id){return allPresentations().find(x=>x.id===id);}
+function cartCount(){return Object.values(cart).reduce((a,b)=>a+b,0)}
+function cartTotal(){return allPresentations().reduce((sum,x)=>sum+x.price*(cart[x.id]||0),0)}
+function renderFilters(){
+  const names=['Todos',...categories.map(c=>c.name)];
+  $('filters').innerHTML=names.map(n=>`<button class="filter ${n===active?'active':''}" data-filter="${esc(n)}">${esc(n)}</button>`).join('');
+  document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;renderFilters();renderProducts()}));
+}
+function renderProducts(){
+  const q=($('search').value||'').toLowerCase().trim();
+  const arr=productsData.filter(p=>(active==='Todos'||p.category===active)&&(`${p.name} ${p.brand||''} ${p.category} ${p.description||''}`).toLowerCase().includes(q));
+  $('products').innerHTML=arr.map(p=>{
+    const opts=p.presentations.map(x=>`<option value="${esc(x.id)}">${esc(x.presentation_name)} · ${money(x.price)}</option>`).join('');
+    const first=p.presentations[0];
+    return `<article class="product"><div class="productvisual">${p.image_url?`<img src="${esc(p.image_url)}" alt="${esc(p.name)}" style="width:100%;height:100%;object-fit:contain;padding:12px">`:'🛒'}</div><div class="productbody"><div class="tag">${esc(p.category)}</div><h3>${esc(p.name)}</h3><p>${esc([p.brand,p.description].filter(Boolean).join(' · ')||'Producto CASERITO STORE')}</p>${p.presentations.length?`<label style="display:block;font-size:11px;color:#536071;font-weight:750;margin-bottom:6px" for="pres-${esc(p.id)}">Presentación</label><select id="pres-${esc(p.id)}" class="presentation-select" style="width:100%;padding:9px;border:1px solid #dce1e7;border-radius:9px;margin-bottom:10px">${opts}</select><div class="productfoot"><span class="price" id="price-${esc(p.id)}">${money(first.price)}</span><button class="add" data-add-product="${esc(p.id)}">Agregar</button></div>`:'<p>Presentaciones próximamente.</p>'}</div></article>`;
+  }).join('')||`<div style="grid-column:1/-1;padding:30px;text-align:center;color:#6c7785">${productsData.length?'No encontramos productos con esa búsqueda.':'Estamos preparando nuestro catálogo. Pronto encontrarás aquí los productos de CASERITO STORE.'}</div>`;
+  arr.forEach(p=>{
+    const sel=$(`pres-${p.id}`);if(!sel)return;
+    sel.addEventListener('change',()=>{const chosen=p.presentations.find(x=>x.id===sel.value);$(`price-${p.id}`).textContent=money(chosen?.price||0)});
+    const btn=document.querySelector(`[data-add-product="${CSS.escape(p.id)}"]`);
+    btn?.addEventListener('click',()=>{const id=sel.value;if(!id)return;cart[id]=(cart[id]||0)+1;updateCart();toast('Presentación agregada al carrito')});
+  });
+}
+function updateCart(){$('count').textContent=cartCount()}
+function open(id){$(id).classList.add('show');document.body.style.overflow='hidden'}
+function close(id){$(id).classList.remove('show');if(!document.querySelector('.overlay.show'))document.body.style.overflow=''}
+function renderCart(){
+  const entries=allPresentations().filter(x=>cart[x.id]);
+  $('cartItems').innerHTML=entries.length?entries.map(x=>`<div class="cartrow"><div><strong>${esc(x.product.name)}</strong><small>${esc(x.presentation_name)} · ${money(x.price)} · ${esc(x.product.brand||x.product.category)}</small></div><div class="qty"><button data-minus="${esc(x.id)}" aria-label="Restar">−</button><b>${cart[x.id]}</b><button data-plus="${esc(x.id)}" aria-label="Sumar">+</button></div><button class="remove" data-remove="${esc(x.id)}">Quitar</button></div>`).join(''):'<p class="sub">Tu carrito está vacío. Explora el catálogo y agrega productos.</p>';
+  $('cartTotal').textContent=money(cartTotal());$('goCheckout').disabled=!entries.length;
+  document.querySelectorAll('[data-minus]').forEach(b=>b.onclick=()=>{const id=b.dataset.minus;cart[id]--;if(cart[id]<=0)delete cart[id];updateCart();renderCart()});
+  document.querySelectorAll('[data-plus]').forEach(b=>b.onclick=()=>{const id=b.dataset.plus;cart[id]++;updateCart();renderCart()});
+  document.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>{delete cart[b.dataset.remove];updateCart();renderCart()});
+}
+function renderSummary(){
+  const entries=allPresentations().filter(x=>cart[x.id]);
+  $('checkoutSummary').innerHTML=entries.map(x=>`<div class="summaryline"><span>${esc(x.product.name)} – ${esc(x.presentation_name)} × ${cart[x.id]}</span><span>${money(x.price*cart[x.id])}</span></div>`).join('');
+  $('checkoutTotal').textContent=money(cartTotal());
+}
 function toggleDelivery(){const province=$('delivery').value==='province';$('districtField').classList.toggle('hidden',province);$('addressField').classList.toggle('hidden',province);$('regionField').classList.toggle('hidden',!province);$('agencyField').classList.toggle('hidden',!province);$('consigneeField').classList.toggle('hidden',!province);$('district').required=!province;$('address').required=!province;$('region').required=province;$('agency').required=province;}
-document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));renderProducts()}));document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>{active=a.dataset.jump;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x.dataset.filter===active));renderProducts()}));$('search').addEventListener('input',renderProducts);
-$('cartButton').onclick=()=>{renderCart();open('cartOverlay')};$('goCheckout').onclick=()=>{close('cartOverlay');renderSummary();$('checkoutForm').classList.remove('hidden');$('orderResult').classList.add('hidden');open('checkoutOverlay')};$('delivery').addEventListener('change',toggleDelivery);document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>close(b.dataset.close));document.querySelectorAll('.overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)close(o.id)}));
-$('checkoutForm').addEventListener('submit',e=>{e.preventDefault();if(!cartCount())return;const f=new FormData(e.target);const order='CS-'+Date.now().toString().slice(-8);const lines=productsData.filter(p=>cart[p.id]).map(p=>`${p.name} x ${cart[p.id]} = ${money(p.price*cart[p.id])}`).join('\n');const delivery=f.get('delivery')==='lima'?`Delivery en Lima\nDistrito: ${f.get('district')}\nDirección: ${f.get('address')}`:`Envío a provincia por agencia\nDestino: ${f.get('region')}\nAgencia: ${f.get('agency')}\nRecojo: ${f.get('consignee')||'Por coordinar'}`;const msg=`PEDIDO DE DEMOSTRACIÓN ${order}\nCliente: ${f.get('name')}\nDocumento: ${f.get('doc')}\nCorreo: ${f.get('email')}\nCelular: ${f.get('phone')}\n\n${lines}\n\nTotal referencial: ${money(cartTotal())}\n${delivery}\nObservaciones: ${f.get('notes')||'Ninguna'}\nPago: transferencia bancaria pendiente de validación.`;$('checkoutForm').classList.add('hidden');$('orderResult').classList.remove('hidden');$('orderResult').innerHTML=`<div class="successbox"><h3 style="margin:0 0 8px">Pedido de demostración preparado</h3><b>Número: ${order}</b><p>Hemos simulado el registro de tu pedido. En la tienda real, este pedido se guardará en una base de datos y el equipo validará la transferencia antes de confirmarlo.</p><p><b>Importante:</b> esta versión no envía el pedido al almacén ni procesa pagos. No realices transferencias con estos datos de prueba.</p><button class="secondary" id="copyOrder" type="button">Copiar resumen del pedido</button> <button class="primary" id="finishOrder" type="button">Volver a la tienda</button></div>`;$('copyOrder').onclick=()=>{navigator.clipboard?.writeText(msg).then(()=>toast('Resumen copiado')).catch(()=>toast('No se pudo copiar automáticamente'))};$('finishOrder').onclick=()=>{cart={};updateCart();close('checkoutOverlay');e.target.reset();toggleDelivery();renderProducts();};});
-$('year').textContent=new Date().getFullYear();toggleDelivery();renderProducts();updateCart();
+async function loadCatalog(){
+  $('products').innerHTML='<div style="grid-column:1/-1;padding:30px;text-align:center;color:#6c7785">Cargando catálogo…</div>';
+  try{
+    const [cats,prods,pres]=await Promise.all([
+      apiGet('categories','select=id,name,active&active=eq.true&order=name.asc'),
+      apiGet('products','select=id,category_id,name,brand,description,sku,image_url,active&active=eq.true&order=name.asc'),
+      apiGet('product_presentations','select=id,product_id,presentation_name,units_per_package,price,sku,active&active=eq.true&order=presentation_name.asc')
+    ]);
+    categories=cats;
+    const catMap=new Map(cats.map(c=>[c.id,c.name]));
+    const byProduct=new Map();
+    pres.forEach(x=>{if(!byProduct.has(x.product_id))byProduct.set(x.product_id,[]);byProduct.get(x.product_id).push(x)});
+    productsData=prods.filter(p=>catMap.has(p.category_id)).map(p=>({...p,category:catMap.get(p.category_id),presentations:byProduct.get(p.id)||[]}));
+    renderFilters();renderProducts();
+    $('catalogNotice').innerHTML='<b>Catálogo conectado:</b> los productos, marcas, presentaciones y precios se consultan desde Supabase. Los pedidos aún no se registran ni se envían; estamos habilitando esa función de forma segura.';
+  }catch(err){
+    console.error('Error al cargar catálogo:',err);
+    $('products').innerHTML='<div style="grid-column:1/-1;padding:25px;text-align:center;color:#9b3434">No pudimos cargar el catálogo. Verifica la conexión e inténtalo nuevamente.</div>';
+    $('catalogNotice').innerHTML='<b>No se pudo conectar al catálogo.</b> Revisa la configuración de Supabase y vuelve a cargar la página.';
+  }
+}
+document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>{active=a.dataset.jump;renderFilters();renderProducts()}));
+$('search').addEventListener('input',renderProducts);
+$('cartButton').onclick=()=>{renderCart();open('cartOverlay')};
+$('goCheckout').onclick=()=>{close('cartOverlay');renderSummary();$('checkoutForm').classList.remove('hidden');$('orderResult').classList.add('hidden');open('checkoutOverlay')};
+$('delivery').addEventListener('change',toggleDelivery);
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>close(b.dataset.close));
+document.querySelectorAll('.overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)close(o.id)}));
+$('checkoutForm').addEventListener('submit',e=>{
+  e.preventDefault();if(!cartCount())return;
+  const f=new FormData(e.target);
+  const order='CS-'+Date.now().toString().slice(-8);
+  const lines=allPresentations().filter(x=>cart[x.id]).map(x=>`${x.product.name} – ${x.presentation_name} x ${cart[x.id]} = ${money(x.price*cart[x.id])}`).join('\n');
+  const delivery=f.get('delivery')==='lima'?`Delivery en Lima\nDistrito: ${f.get('district')}\nDirección: ${f.get('address')}`:`Envío a provincia por agencia\nDestino: ${f.get('region')}\nAgencia: ${f.get('agency')}\nRecojo: ${f.get('consignee')||'Por coordinar'}`;
+  const msg=`SOLICITUD DE PEDIDO (NO ENVIADA) ${order}\nCliente: ${f.get('name')}\nDocumento: ${f.get('doc')}\nCorreo: ${f.get('email')}\nCelular: ${f.get('phone')}\n\n${lines}\n\nTotal de productos: ${money(cartTotal())}\n${delivery}\nObservaciones: ${f.get('notes')||'Ninguna'}\nPago: transferencia bancaria, pendiente de coordinación.`;
+  $('checkoutForm').classList.add('hidden');$('orderResult').classList.remove('hidden');
+  $('orderResult').innerHTML=`<div class="successbox"><h3 style="margin:0 0 8px">Resumen preparado</h3><b>Referencia: ${order}</b><p>Este resumen todavía no se ha enviado ni guardado. CASERITO STORE aún debe habilitar el registro seguro de pedidos.</p><p><b>No realices transferencias:</b> el proceso de pago todavía no está habilitado.</p><button class="secondary" id="copyOrder" type="button">Copiar resumen</button> <button class="primary" id="finishOrder" type="button">Volver a la tienda</button></div>`;
+  $('copyOrder').onclick=()=>{navigator.clipboard?.writeText(msg).then(()=>toast('Resumen copiado')).catch(()=>toast('No se pudo copiar automáticamente'))};
+  $('finishOrder').onclick=()=>{cart={};updateCart();close('checkoutOverlay');e.target.reset();toggleDelivery();renderProducts()};
+});
+$('year').textContent=new Date().getFullYear();toggleDelivery();renderFilters();loadCatalog();updateCart();
 </script>
 </body></html>
